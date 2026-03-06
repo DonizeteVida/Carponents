@@ -25,3 +25,4 @@ dependencyResolutionManagement {
 rootProject.name = "Carponents"
 include(":app")
 include(":stub")
+include(":components:compose")
