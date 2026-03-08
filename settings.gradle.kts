@@ -24,6 +24,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "Carponents"
 include(":app")
+include(":carx")
 include(":stub")
 include(":components:compose")
 include(":components:xml")
