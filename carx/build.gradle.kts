@@ -40,7 +40,7 @@ kotlin {
 }
 
 dependencies {
-    compileOnly(project(":stub"))
+    compileOnlyApi(project(":stub"))
 
     implementation(libs.androidx.core.ktx)
 }
