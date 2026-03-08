@@ -37,3 +37,8 @@ In this case, you need to upload an XML containing which permissions you want to
 ```bash
 adb push docs/com.automotive.components.xml /product/etc/permissions/
 ```
+
+Then, you can reboot your device:
+```bash
+adb reboot
+```
