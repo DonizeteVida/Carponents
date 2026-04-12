@@ -38,12 +38,12 @@ class CarxPropertyManager(
     }
 
     @OptIn(ExperimentalCoroutinesApi::class)
-    fun observeProperty(propertyId: Int, areaId: Int = 0): Flow<CarPropertyValue<*>> =
+    fun observeProperty(propertyId: Int, areaId: Int): Flow<CarPropertyValue<*>> =
         carPropertyManager.flatMapLatest { manager ->
             callbackFlow {
                 val callback = object : CarPropertyManager.CarPropertyEventCallback {
                     override fun onChangeEvent(value: CarPropertyValue<*>) {
-                        if (value.propertyId == propertyId && (areaId == 0 || value.areaId == areaId)) {
+                        if (value.propertyId == propertyId && value.areaId == areaId) {
                             trySend(value)
                         }
                     }
