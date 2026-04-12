@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Carponents</string>
+    <string name="hvac_fan_speed_label">Fan Speed</string>
 </resources>
